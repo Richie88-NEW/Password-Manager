@@ -1,0 +1,22 @@
+# Dependencies and generated frontend output
+node_modules/
+dist/
+
+# Local settings
+.env
+.env.*
+!.env.example
+.DS_Store
+
+# Local account data and backups
+data.json
+data.json.bak
+account-manager-data.json
+account-manager-data.json.bak
+local-data/
+*.db
+*.sqlite
+*.sqlite3
+*.bak
+*.backup
+migration-backup/
